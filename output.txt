@@ -1,0 +1,18 @@
+Gram determinant leading term t**6*x**2*y**2*(x - y)**2/135
+1-G -4*x**6/1575 + x**4/45
+1-H 4*x**6/945 + x**4/45
+B 3 - 2*x**2/5
+opposite local curvature bounds [-0.136514309793710708618164063 +/- 5.00e-28] [-0.106165171135216951370239258 +/- 1.88e-28]
+unique peak inside [4.6015916319531293,4.6015916319531294] [0.09112169602927761 +/- 5.23e-18]
+sector 1 boxes 4347 depth 23 uncertain divisions split 42
+sector -1 boxes 665 depth 21 uncertain divisions split 0
+false sector bound rejected 1
+false sector bound rejected -1
+d=3.9, G < 0.091, G,H < 0.09113. Lower false bound and six bad pairs rejected.
+window maximum error 8.0431e-87
+projection 0.01 0.010001 0.999999999777735871542
+projection 0.01 -0.01 0.999999999777773544959
+projection 4 -4.6 0.0760355250372373208061
+projection 7 7.000000001 0.0354819922259413124129
+projection 8 -11 0.0237373620591890131879
+cosine fit 4.6015916319531293720859352943 0.091121696029277611230668633043
